@@ -1,0 +1,59 @@
+{
+  "eda": {
+    "rows": 1470,
+    "columns": 35,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "attrition_counts": {
+      "No": 1233,
+      "Yes": 237
+    },
+    "attrition_rate": 0.16122448979591836,
+    "static_summary": {
+      "EmployeeCount": {
+        "nunique": 1,
+        "sample": "1"
+      },
+      "EmployeeNumber": {
+        "nunique": 1470,
+        "sample": "1"
+      },
+      "StandardHours": {
+        "nunique": 1,
+        "sample": "80"
+      },
+      "Over18": {
+        "nunique": 1,
+        "sample": "Y"
+      }
+    }
+  },
+  "num_encoded_features": 44,
+  "train_shape": [
+    1176,
+    44
+  ],
+  "test_shape": [
+    294,
+    44
+  ],
+  "cv_roc_auc": {
+    "rf": 0.8066730624438346,
+    "gb": 0.8250590327533956,
+    "xgb": 0.8143172305475271
+  },
+  "soft_weighted_weights": {
+    "rf": 0.3298,
+    "gb": 0.3373,
+    "xgb": 0.3329
+  },
+  "best_voting_model": {
+    "Model": "Voting (Soft - Weighted Avg)",
+    "Accuracy": 0.8503401360544217,
+    "Precision": 0.5789473684210527,
+    "Recall": 0.23404255319148937,
+    "F1-Score": 0.3333333333333333,
+    "ROC-AUC": 0.7991213713498148,
+    "ROC-AUC Type": "probability"
+  }
+}
